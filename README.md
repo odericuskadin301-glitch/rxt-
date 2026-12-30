@@ -41,36 +41,19 @@
 ## 三、目录结构
 
 ```
-AgriFund/
-├── backend/                     # 后端 Spring Boot 工程
-│   ├── pom.xml
-│   ├── uploads/                 # 上传文件存储目录
-│   └── src/main/
-│       ├── java/com/gdlr/       # controller / service / mapper / model / config / security ...
-│       └── resources/
-│           ├── application.yml
-│           └── com/gdlr/mapper/ # MyBatis XML（如 UserMapper.xml）
-├── frontend/
-│   ├── AgriFund/                # 正式前端工程（Vue 3 + Vite）
-│   │   ├── src/api/             # auth.js / request.js / resources.js
-│   │   ├── src/components/      # 12 个公共组件（导航、分页、弹窗、验证码等）
-│   │   ├── src/views/           # 48 个页面视图
-│   │   └── vite.config.js
-│   ├── Prototype/               # 静态原型
-│   └── Prototype2/
-├── 融销通项目答辩/               # 答辩 PPT、PDF 与页面源码
-├── 交付文档/                     # Word 交付文档（.doc / .docx）
-│   ├── 可行性研究报告.doc
-│   ├── 接口文档.docx
-│   ├── 数据库设计报告.docx
-│   ├── 概要设计说明书.doc
-│   ├── 融销通平台运行说明与操作手册.docx
-│   ├── 融销通项目日程表.docx
-│   └── 详细设计报告.docx
-├── 融销通项目答辩.pptx
-├── 答辩视频.mp4                  # Git LFS
-├── 源代码.zip
-└── README.md
+rxt-/
+├── README.md
+├── 源代码.zip                     # 项目源代码
+├── 融销通项目答辩.pptx             # 答辩演示文稿
+├── 答辩视频.mp4                    # 答辩视频（Git LFS）
+└── 交付文档/                       # Word 交付文档（.doc / .docx）
+    ├── 可行性研究报告.doc
+    ├── 接口文档.docx
+    ├── 数据库设计报告.docx
+    ├── 概要设计说明书.doc
+    ├── 融销通平台运行说明与操作手册.docx
+    ├── 融销通项目日程表.docx
+    └── 详细设计报告.docx
 ```
 
 ---
