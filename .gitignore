@@ -1,0 +1,18 @@
+# 构建产物
+backend/target/
+**/dist/
+**/node_modules/
+backend/uploads/
+*.class
+
+# IDE / 系统
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# 日志与临时文件
+*.log
+temp/
+__pycache__/
+*.pyc

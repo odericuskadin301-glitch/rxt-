@@ -1,0 +1,95 @@
+@import "./base.css";
+@import "./workbench.css";
+
+/* 通用按钮：BA 斜角按钮 */
+.btn-main {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 14px 30px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  text-decoration: none;
+  transition: transform 167ms cubic-bezier(0.42, 0.34, 0.12, 1);
+}
+.btn-main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transform: skewX(-10deg);
+  border-radius: 4px;
+  background: var(--accent);
+  box-shadow: 0 3px 5px rgba(45, 76, 114, 0.15);
+}
+.btn-main::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  z-index: -1;
+  pointer-events: none;
+  transform: skewX(-10deg);
+  border-radius: 3px;
+  background: linear-gradient(120deg, transparent 56%, #ffffff35 56%, #ffffff35 75%, transparent 75%);
+}
+.btn-main:hover {
+  transform: translateY(-2px);
+}
+.btn-main:active {
+  transform: scale(0.95);
+}
+.btn-main span {
+  transition: transform 0.2s ease;
+}
+.btn-main:hover span {
+  transform: translateX(5px);
+}
+.btn-main.light {
+  background: transparent;
+}
+.btn-main.light::before {
+  background: var(--yellow);
+}
+
+.btn-line {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  text-decoration: none;
+  transition: transform 167ms cubic-bezier(0.42, 0.34, 0.12, 1);
+}
+.btn-line::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transform: skewX(-10deg);
+  border-radius: 4px;
+  background: var(--ba-white, #fff);
+  border: 1px solid #c7dff0;
+  box-shadow: 0 3px 5px rgba(45, 76, 114, 0.1);
+}
+.btn-line:hover {
+  transform: translateY(-2px);
+}
+.btn-line:active {
+  transform: scale(0.95);
+}

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriFund · 农业产业基金服务平台</title>
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+  <!-- 顶部进度条 -->
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- 导航 -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#home" aria-label="AgriFund 首页">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"><path d="M5 21h14"/><path d="M8 21v-6l4-3 4 3v6"/><path d="M8 12V6"/><path d="M16 12V6"/><path d="M12 15v2"/></svg>
+        </span>
+        <span class="logo-word">AGRIFUND</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">首页</a>
+        <a href="#finance">融资产品</a>
+        <a href="#market">农产品</a>
+        <a href="#expert">专家咨询</a>
+        <a href="#knowledge">农业知识</a>
+        <a href="#about">关于我们</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn-ghost" href="index.html">登录</a>
+        <a class="btn-solid" href="index.html">注册</a>
+        <button class="burger" id="burger" aria-label="菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">AGRICULTURAL FUND PLATFORM · 农业产业基金</p>
+          <h1 class="hero-title">让每一寸土地<br />都值得被投资</h1>
+          <p class="hero-desc">
+            连接农户、采购方与资本，提供融资申请、农产品交易、专家咨询与农业知识的一站式可信服务。
+          </p>
+          <div class="hero-cta">
+            <a class="btn-main" href="#finance">立即融资 <span>→</span></a>
+            <a class="btn-line" href="#expert">预约专家</a>
+          </div>
+          <ul class="hero-trust">
+            <li><b>26</b> 合作银行</li>
+            <li><b>128</b> 农业专家</li>
+            <li><b>3,200+</b> 服务农户</li>
+          </ul>
+        </div>
+
+        <!-- 数据面板 -->
+        <div class="hero-panel" id="heroPanel">
+          <div class="panel-head">
+            <span class="panel-title">LIVE / 热门融资产品</span>
+            <span class="status-dot"><i></i>上架</span>
+          </div>
+
+          <div class="prod">
+            <div class="prod-tag">水稻种植贷</div>
+            <div class="prod-rate"><b>3.85</b><span>%</span><em>年化利率</em></div>
+            <div class="prod-row">
+              <div><label>额度范围</label><b>¥5万 – 500万</b></div>
+              <div><label>期限</label><b>6 – 36 月</b></div>
+            </div>
+            <div class="prod-row">
+              <div><label>担保方式</label><b>信用</b></div>
+              <div><label>放款速度</label><b>最快 1 天</b></div>
+            </div>
+            <div class="meter"><span style="width:68%"></span></div>
+            <div class="meter-meta"><span>已授信额度</span><span>68%</span></div>
+          </div>
+
+          <div class="panel-foot">
+            <span class="mono">REF: #FP-2026-0107</span>
+            <a href="#finance">查看详情 →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 滚动提示 -->
+      <div class="scroll-hint"><span>SCROLL</span><i></i></div>
+    </section>
+
+    <!-- ============ 数据统计 ============ -->
+    <section class="stats" aria-label="平台数据">
+      <div class="stat" data-reveal>
+        <b class="count" data-count="12.8" data-decimals="1">0</b><em>亿</em>
+        <span>累计撮合融资</span>
+      </div>
+      <div class="stat" data-reveal>
+        <b class="count" data-count="3200">0</b><em>+</em>
+        <span>服务农户与主体</span>
+      </div>
+      <div class="stat" data-reveal>
+        <b class="count" data-count="128">0</b><em>位</em>
+        <span>入驻农业专家</span>
+      </div>
+      <div class="stat" data-reveal>
+        <b class="count" data-count="98.6" data-decimals="1">0</b><em>%</em>
+        <span>用户满意度</span>
+      </div>
+    </section>
+
+    <!-- ============ 核心功能 ============ -->
+    <section class="section" id="services">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">CORE SERVICES</p>
+        <h2 class="sec-title">四大核心服务</h2>
+      </div>
+      <div class="cards-grid">
+        <a class="s-card" href="#finance" data-reveal>
+          <span class="idx">01</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><rect x="3" y="5" width="18" height="14"/><path d="M3 9h18"/><path d="M7 14h4"/></svg>
+          <h3>融资申请</h3>
+          <p>对接 26 家银行产品，在线申请、进度可视。</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="s-card" href="#market" data-reveal>
+          <span class="idx">02</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M2 7h13v10H2z"/><path d="M15 10h4l2.5 3.5V17H15"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg>
+          <h3>农产品交易</h3>
+          <p>源头货源直采，产地溯源，购销双方可信对接。</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="s-card" href="#expert" data-reveal>
+          <span class="idx">03</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.3 3.1-5.5 7-5.5s7 2.2 7 5.5"/></svg>
+          <h3>专家咨询</h3>
+          <p>128 位农业专家在线答疑、预约上门指导。</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="s-card" href="#knowledge" data-reveal>
+          <span class="idx">04</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
+          <h3>知识问答</h3>
+          <p>种植技术、政策解读、市场行情，一站掌握。</p>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ 融资产品 ============ -->
+    <section class="section section-alt" id="finance">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">FINANCE PRODUCTS</p>
+        <h2 class="sec-title">热门融资产品</h2>
+        <a class="sec-more" href="#">查看全部 →</a>
+      </div>
+      <div class="prod-grid">
+        <article class="f-card" data-reveal>
+          <div class="f-top"><span class="f-bank">农业银行</span><span class="f-status">上架</span></div>
+          <h3>水稻种植贷</h3>
+          <div class="f-rate"><b>3.85</b><span>%</span><em>年化利率</em></div>
+          <ul class="f-meta">
+            <li><span>额度</span><b>¥5万 – 500万</b></li>
+            <li><span>期限</span><b>6 – 36 月</b></li>
+            <li><span>担保</span><b>信用</b></li>
+          </ul>
+          <a class="f-cta" href="#">申请融资 →</a>
+        </article>
+        <article class="f-card" data-reveal>
+          <div class="f-top"><span class="f-bank">农商银行</span><span class="f-status">上架</span></div>
+          <h3>大棚设施贷</h3>
+          <div class="f-rate"><b>4.20</b><span>%</span><em>年化利率</em></div>
+          <ul class="f-meta">
+            <li><span>额度</span><b>¥10万 – 800万</b></li>
+            <li><span>期限</span><b>12 – 60 月</b></li>
+            <li><span>担保</span><b>抵押</b></li>
+          </ul>
+          <a class="f-cta" href="#">申请融资 →</a>
+        </article>
+        <article class="f-card" data-reveal>
+          <div class="f-top"><span class="f-bank">邮储银行</span><span class="f-status">上架</span></div>
+          <h3>畜牧养殖贷</h3>
+          <div class="f-rate"><b>4.55</b><span>%</span><em>年化利率</em></div>
+          <ul class="f-meta">
+            <li><span>额度</span><b>¥20万 – 1000万</b></li>
+            <li><span>期限</span><b>6 – 48 月</b></li>
+            <li><span>担保</span><b>保证</b></li>
+          </ul>
+          <a class="f-cta" href="#">申请融资 →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 农产品 ============ -->
+    <section class="section" id="market">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">MARKET</p>
+        <h2 class="sec-title">源头好物直采</h2>
+        <a class="sec-more" href="#">进入商城 →</a>
+      </div>
+      <div class="goods-grid">
+        <article class="g-card" data-reveal>
+          <div class="g-cover c1"><span>赣南脐橙</span></div>
+          <div class="g-body">
+            <h3>赣南脐橙 · 精选果</h3>
+            <div class="g-meta"><span>产地 江西赣州</span><span>库存 2,400 箱</span></div>
+            <div class="g-price"><b>¥ 78.00</b><em>/箱 · 10斤装</em></div>
+          </div>
+        </article>
+        <article class="g-card" data-reveal>
+          <div class="g-cover c2"><span>五常大米</span></div>
+          <div class="g-body">
+            <h3>五常稻花香 · 有机米</h3>
+            <div class="g-meta"><span>产地 黑龙江五常</span><span>库存 1,150 袋</span></div>
+            <div class="g-price"><b>¥ 128.00</b><em>/袋 · 10kg</em></div>
+          </div>
+        </article>
+        <article class="g-card" data-reveal>
+          <div class="g-cover c3"><span>高山茶叶</span></div>
+          <div class="g-body">
+            <h3>安溪铁观音 · 春茶</h3>
+            <div class="g-meta"><span>产地 福建安溪</span><span>库存 680 盒</span></div>
+            <div class="g-price"><b>¥ 198.00</b><em>/盒 · 250g</em></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 专家团队 ============ -->
+    <section class="section section-alt" id="expert">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">EXPERTS</p>
+        <h2 class="sec-title">权威专家团队</h2>
+        <a class="sec-more" href="#">全部专家 →</a>
+      </div>
+      <div class="expert-grid">
+        <article class="e-card" data-reveal>
+          <div class="e-avatar a1">张</div>
+          <h3>张建国</h3>
+          <p class="e-title">研究员 · 水稻育种</p>
+          <p class="e-org">中国农科院</p>
+          <div class="e-tags"><span>水稻</span><span>育种</span><span>栽培</span></div>
+          <div class="e-foot"><span class="rating">★ 4.9</span><span>回复 320</span><span>预约 48</span></div>
+        </article>
+        <article class="e-card" data-reveal>
+          <div class="e-avatar a2">李</div>
+          <h3>李秀兰</h3>
+          <p class="e-title">教授 · 植物保护</p>
+          <p class="e-org">华中农业大学</p>
+          <div class="e-tags"><span>植保</span><span>病虫害</span><span>绿色防控</span></div>
+          <div class="e-foot"><span class="rating">★ 4.8</span><span>回复 256</span><span>预约 62</span></div>
+        </article>
+        <article class="e-card" data-reveal>
+          <div class="e-avatar a3">王</div>
+          <h3>王海涛</h3>
+          <p class="e-title">高级农艺师 · 设施农业</p>
+          <p class="e-org">省农技推广站</p>
+          <div class="e-tags"><span>大棚</span><span>设施</span><span>节水</span></div>
+          <div class="e-foot"><span class="rating">★ 4.7</span><span>回复 198</span><span>预约 71</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 农业知识 ============ -->
+    <section class="section" id="knowledge">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">KNOWLEDGE</p>
+        <h2 class="sec-title">农业知识精选</h2>
+        <a class="sec-more" href="#">更多内容 →</a>
+      </div>
+      <div class="k-list">
+        <a class="k-item" href="#" data-reveal>
+          <span class="k-tag">种植</span>
+          <div class="k-main">
+            <h3>水稻拔节期水肥管理的关键要点</h3>
+            <p>拔节期是水稻产量形成的关键阶段，合理的水肥调控可显著提升结实率……</p>
+          </div>
+          <span class="k-meta">1.2万 阅读 · 2026-11-18</span>
+        </a>
+        <a class="k-item" href="#" data-reveal>
+          <span class="k-tag">政策</span>
+          <div class="k-main">
+            <h3>2026 年农业保险补贴政策解读</h3>
+            <p>新一轮中央财政农业保险保费补贴政策落地，三大主粮作物完全成本保险……</p>
+          </div>
+          <span class="k-meta">8,600 阅读 · 2026-11-12</span>
+        </a>
+        <a class="k-item" href="#" data-reveal>
+          <span class="k-tag">行情</span>
+          <div class="k-main">
+            <h3>四季度生猪价格走势与出栏建议</h3>
+            <p>结合产能去化节奏与消费季节性，对四季度生猪价格区间给出研判……</p>
+          </div>
+          <span class="k-meta">6,300 阅读 · 2026-11-06</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ CTA 横幅 ============ -->
+    <section class="cta" data-reveal>
+      <div class="cta-inner">
+        <h2>准备好开启你的<br />农业投资了吗？</h2>
+        <p>注册即享融资产品智能匹配与专家一对一咨询。</p>
+        <a class="btn-main light" href="index.html">立即注册 <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="footer" id="about">
+    <div class="footer-grid">
+      <div class="f-brand">
+        <a class="nav-logo" href="#home">
+          <span class="logo-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"><path d="M5 21h14"/><path d="M8 21v-6l4-3 4 3v6"/><path d="M8 12V6"/><path d="M16 12V6"/><path d="M12 15v2"/></svg>
+          </span>
+          <span class="logo-word">AGRIFUND</span>
+        </a>
+        <p>连接农户、采购方与资本，构建可信、透明、高效的农业融资生态。</p>
+      </div>
+      <div class="f-col">
+        <h4>产品</h4>
+        <a href="#finance">融资申请</a>
+        <a href="#market">农产品交易</a>
+        <a href="#expert">专家咨询</a>
+      </div>
+      <div class="f-col">
+        <h4>支持</h4>
+        <a href="#knowledge">农业知识</a>
+        <a href="#">帮助中心</a>
+        <a href="#">意见反馈</a>
+      </div>
+      <div class="f-col">
+        <h4>联系</h4>
+        <a href="#">关于我们</a>
+        <a href="#">服务热线 400-000-0000</a>
+        <a href="#">service@agrifund.cn</a>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>© 2026 AgriFund. 农业产业基金服务平台</span>
+      <span>备案号：演示原型</span>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="返回顶部">↑</button>
+
+  <script src="js/home.js"></script>
+</body>
+</html>

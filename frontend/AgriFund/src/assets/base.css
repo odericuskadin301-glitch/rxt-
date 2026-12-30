@@ -1,0 +1,82 @@
+@import "./ba/ba-theme.css";
+
+/* =========================================================
+   AgriFund · 全局设计 token（BA 蔚蓝档案风格）
+   ========================================================= */
+:root {
+  --paper: #eaf4fb;
+  --paper-2: #f7fbfe;
+  --ink: #2d4664;
+  --panel: #2d4c72;
+  --panel-2: #203b5a;
+  --accent: #72daff;
+  --accent-soft: #bfeaff;
+  --green: #2f7f8f;
+  --danger: #913333;
+  --line: #d4e2eb;
+  --muted: #4c5866;
+  --yellow: #ffd340;
+  --mono: "SFMono-Regular", "Roboto Mono", Consolas, "Courier New", monospace;
+
+  --shadow: 0 10px 26px rgba(45, 76, 114, 0.14);
+  --shadow-sm: 0 3px 9px rgba(45, 76, 114, 0.12);
+  --nav-h: 76px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: var(--ink);
+  background: #eaf4fb;
+  font-family: "BA Rounded", "Noto Sans SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.mono {
+  font-family: var(--mono);
+}
+
+.eyebrow {
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  color: var(--green);
+  text-transform: uppercase;
+}

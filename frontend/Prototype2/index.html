@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriFund · 登录 / 注册</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 网格背景 -->
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <!-- 方形准星光标 -->
+  <div class="reticle" aria-hidden="true"></div>
+
+  <main class="scene">
+    <section class="shell">
+      <!-- ============ 左：品牌区（直角深色面板） ============ -->
+      <aside class="brand" id="brand">
+        <div class="brand-bar" aria-hidden="true"></div>
+
+        <header class="brand-top">
+          <span class="logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter">
+              <path d="M5 21h14" />
+              <path d="M8 21v-6l4-3 4 3v6" />
+              <path d="M8 12V6" />
+              <path d="M16 12V6" />
+              <path d="M12 15v2" />
+            </svg>
+          </span>
+          <span class="brand-name">AGRIFUND</span>
+          <span class="brand-code">/ 农业产业基金</span>
+        </header>
+
+        <div class="brand-body">
+          <p class="eyebrow" id="brandEyebrow">AGRICULTURAL FUND PLATFORM</p>
+          <h1 class="brand-title" id="brandTitle">让每一寸土地<br />都值得被投资</h1>
+          <p class="brand-desc" id="brandDesc">
+            连接农户、采购方与资本，构建可信、透明、高效的农业融资生态。
+          </p>
+        </div>
+
+        <!-- 像素农田阵列 -->
+        <div class="plot" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+
+        <footer class="brand-foot">
+          <span class="index">01</span>
+          <span class="rule"></span>
+          <span id="brandFootText">安全 · 可信 · 高效</span>
+        </footer>
+      </aside>
+
+      <!-- ============ 右：表单区 ============ -->
+      <section class="stage">
+        <!-- 直角分段切换 -->
+        <nav class="tabs" role="tablist">
+          <button class="tab is-active" data-tab="login" role="tab">登录</button>
+          <button class="tab" data-tab="register" role="tab">注册</button>
+          <span class="tab-indicator" aria-hidden="true"></span>
+        </nav>
+
+        <div class="stage-body">
+          <!-- 登录视图 -->
+          <form class="view is-active" id="loginView" novalidate>
+            <p class="form-heading">WELCOME BACK · 欢迎回来</p>
+
+            <label class="field">
+              <input type="text" id="loginAccount" placeholder=" " autocomplete="username" />
+              <span class="field-label">账号 / 手机号</span>
+              <small class="err" data-err="loginAccount"></small>
+            </label>
+
+            <label class="field">
+              <input type="password" id="loginPassword" placeholder=" " autocomplete="current-password" />
+              <span class="field-label">密码</span>
+              <button type="button" class="toggle-pw" data-target="loginPassword" aria-label="显示密码">
+                <svg class="eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg>
+                <svg class="eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3l18 18"/><path d="M10.6 5.1A10.4 10.4 0 0 1 12 5c6.5 0 10 7 10 7a18 18 0 0 1-3.2 3.9M6.6 6.6C4 8.3 2 12 2 12s3.5 7 10 7a10 10 0 0 0 4-.9"/></svg>
+              </button>
+              <small class="err" data-err="loginPassword"></small>
+            </label>
+
+            <div class="captcha-row">
+              <label class="field">
+                <input type="text" id="loginCaptcha" placeholder=" " maxlength="4" autocomplete="off" />
+                <span class="field-label">图形验证码</span>
+                <small class="err" data-err="loginCaptcha"></small>
+              </label>
+              <button type="button" class="captcha" id="captchaBox" title="点击刷新" aria-label="图形验证码，点击刷新"></button>
+            </div>
+
+            <div class="row-between">
+              <label class="check">
+                <input type="checkbox" id="remember" />
+                <span class="box"></span>
+                <span>记住我</span>
+              </label>
+              <button type="button" class="link">忘记密码？</button>
+            </div>
+
+            <button type="submit" class="btn" id="loginBtn">
+              <span class="btn-text">登录</span>
+              <span class="btn-arrow">→</span>
+            </button>
+          </form>
+
+          <!-- 注册视图 -->
+          <form class="view" id="registerView" novalidate>
+            <p class="form-heading">CREATE ACCOUNT · 创建账号</p>
+
+            <label class="field">
+              <input type="text" id="regUsername" placeholder=" " autocomplete="username" />
+              <span class="field-label">用户名（4-20 位字母数字）</span>
+              <small class="err" data-err="regUsername"></small>
+            </label>
+
+            <label class="field">
+              <input type="text" id="regPhone" placeholder=" " inputmode="numeric" maxlength="11" />
+              <span class="field-label">手机号</span>
+              <small class="err" data-err="regPhone"></small>
+            </label>
+
+            <label class="field">
+              <input type="password" id="regPassword" placeholder=" " autocomplete="new-password" />
+              <span class="field-label">密码（8-20 位，含字母和数字）</span>
+              <button type="button" class="toggle-pw" data-target="regPassword" aria-label="显示密码">
+                <svg class="eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg>
+                <svg class="eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3l18 18"/><path d="M10.6 5.1A10.4 10.4 0 0 1 12 5c6.5 0 10 7 10 7a18 18 0 0 1-3.2 3.9M6.6 6.6C4 8.3 2 12 2 12s3.5 7 10 7a10 10 0 0 0 4-.9"/></svg>
+              </button>
+              <span class="strength" id="strength" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+              <small class="err" data-err="regPassword"></small>
+            </label>
+
+            <label class="field">
+              <input type="password" id="regConfirm" placeholder=" " autocomplete="new-password" />
+              <span class="field-label">确认密码</span>
+              <small class="err" data-err="regConfirm"></small>
+            </label>
+
+            <div class="captcha-row">
+              <label class="field">
+                <input type="text" id="regSms" placeholder=" " maxlength="6" inputmode="numeric" />
+                <span class="field-label">短信验证码</span>
+                <small class="err" data-err="regSms"></small>
+              </label>
+              <button type="button" class="sms" id="smsBtn">获取验证码</button>
+            </div>
+
+            <fieldset class="seg">
+              <legend class="seg-legend">选择你的身份 / ROLE</legend>
+              <div class="seg-options">
+                <label class="seg-item">
+                  <input type="radio" name="userType" value="farmer" checked />
+                  <span class="seg-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M5 21h14"/><path d="M8 21v-6l4-3 4 3v6"/><path d="M8 12V6"/><path d="M16 12V6"/></svg>
+                    <b>农户</b>
+                  </span>
+                </label>
+                <label class="seg-item">
+                  <input type="radio" name="userType" value="buyer" />
+                  <span class="seg-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M2 7h13v10H2z"/><path d="M15 10h4l2.5 3.5V17H15"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg>
+                    <b>采购方</b>
+                  </span>
+                </label>
+                <label class="seg-item">
+                  <input type="radio" name="userType" value="consumer" />
+                  <span class="seg-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M6 8h12l-1 12H7z"/><path d="M9 11V7a3 3 0 0 1 6 0v4"/></svg>
+                    <b>普通买家</b>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <label class="check agreement">
+              <input type="checkbox" id="agreement" />
+              <span class="box"></span>
+              <span>我已阅读并同意 <a href="#" class="link">《用户协议》</a> 和 <a href="#" class="link">《隐私政策》</a></span>
+            </label>
+            <small class="err err-agreement" data-err="agreement"></small>
+
+            <button type="submit" class="btn" id="regBtn">
+              <span class="btn-text">注册</span>
+              <span class="btn-arrow">→</span>
+            </button>
+          </form>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
