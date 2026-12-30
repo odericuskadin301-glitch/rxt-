@@ -43,7 +43,8 @@
 ```
 rxt-/
 ├── README.md
-├── 源代码.zip                     # 项目源代码
+├── backend/                       # 后端 Spring Boot 工程
+├── frontend/                      # 前端工程（AgriFund）与静态原型（Prototype、Prototype2）
 ├── 融销通项目答辩.pptx             # 答辩演示文稿
 ├── 答辩视频.mp4                    # 答辩视频（Git LFS）
 └── 交付文档/                       # Word 交付文档（.doc / .docx）
